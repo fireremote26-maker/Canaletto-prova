@@ -1,1 +1,9 @@
-# Canaletto-prova
+# Canaletto (prova)
+
+Lettore di liste M3U e Xtream Codes per Fire TV Stick (Fire OS) e Android TV, con guida TV, preferiti e ricerca.
+
+**L'app non contiene canali.** Ognuno inserisce la propria lista e deve avere il diritto di usarla.
+
+- Versione: 1.2 (di prova)
+- Scarica: [Canaletto.apk](https://github.com/fireremote26-maker/Canaletto-prova/raw/main/Canaletto.apk)
+- Android 5.1 / Fire OS 5 o successivo. Non funziona sulle Stick con Vega OS.
