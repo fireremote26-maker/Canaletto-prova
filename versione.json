@@ -1,7 +1,7 @@
 {
-  "codice": 13,
-  "versione": "2.2",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/e09e0225f01868663e84692fc157693d717f9e08/Canaletto.apk",
-  "sha256": "eb9054a49f3b138243f728b73b560e46602feac168b885a1caad9f5794e2f3a4",
-  "novita": "• Scritta \"VPN accesa\" o \"VPN spenta\" nella schermata iniziale\n• Premila per aprire la tua VPN: la scegli tu la prima volta"
+  "codice": 14,
+  "versione": "2.3",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/a1c96dd50f713f42cd37e4a857437b4bf01613a2/Canaletto.apk",
+  "sha256": "3f81d6ac451bf88fbab2a4a3b69df39f2da763e2bc637ed46255c62f2a5c6ce8",
+  "novita": "• Guida TV automatica per le liste in chiaro che non ce l'hanno: la trova Canaletto\n• Abbina meglio i canali scritti in modo diverso, come \"Rai 1 (1080p)\"\n• Scrive per quanti canali la guida è attiva"
 }
