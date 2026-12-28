@@ -1,7 +1,7 @@
 {
-  "codice": 16,
-  "versione": "2.5",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/65e9590e4d193f42afbbf1b7998ac28dbb83588d/Canaletto.apk",
-  "sha256": "3061155f89d357c40a74a07912d0bef6706d0472dc1a74a230704c9778de7d41",
-  "novita": "Nuovo sfondo: città di mare con le palme al tramonto."
+  "codice": 17,
+  "versione": "2.6",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/4d2edde5666d667a612f6f30061163f8891c17bd/Canaletto.apk",
+  "sha256": "67a464700209c0d3716656feb925835fc9be90cb568b59c49771555c240f7d41",
+  "novita": "Se un canale non si apre, riprova più volte e dice il motivo."
 }
