@@ -1,7 +1,7 @@
 {
-  "codice": 15,
-  "versione": "2.4",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/aa3185ad449b25f916e86d9c662631b551eb13a8/Canaletto.apk",
-  "sha256": "996a783ccb09301d3f484f9dcb2a23a48ac176ca9231678740c06fb22b2ea98b",
-  "novita": "Nuovo aspetto: colori del tramonto, nuova icona e nuovo sfondo."
+  "codice": 16,
+  "versione": "2.5",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/65e9590e4d193f42afbbf1b7998ac28dbb83588d/Canaletto.apk",
+  "sha256": "3061155f89d357c40a74a07912d0bef6706d0472dc1a74a230704c9778de7d41",
+  "novita": "Nuovo sfondo: città di mare con le palme al tramonto."
 }
