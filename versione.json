@@ -1,7 +1,7 @@
 {
-  "codice": 12,
-  "versione": "2.1",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/9292553775cc9466b617cc2f7999929e5da8b416/Canaletto.apk",
-  "sha256": "ab4cd2280f9baa027d8d2a002b804fd2cb87e17cf735c2b2f952b1edb5453285",
-  "novita": "• Canaletto si aggiorna da sola: quando esce una versione nuova te la propone\n• Guida passo passo per dare il permesso, la prima volta"
+  "codice": 13,
+  "versione": "2.2",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/e09e0225f01868663e84692fc157693d717f9e08/Canaletto.apk",
+  "sha256": "eb9054a49f3b138243f728b73b560e46602feac168b885a1caad9f5794e2f3a4",
+  "novita": "• Scritta \"VPN accesa\" o \"VPN spenta\" nella schermata iniziale\n• Premila per aprire la tua VPN: la scegli tu la prima volta"
 }
