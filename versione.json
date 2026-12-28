@@ -1,7 +1,7 @@
 {
-  "codice": 14,
-  "versione": "2.3",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/a1c96dd50f713f42cd37e4a857437b4bf01613a2/Canaletto.apk",
-  "sha256": "3f81d6ac451bf88fbab2a4a3b69df39f2da763e2bc637ed46255c62f2a5c6ce8",
-  "novita": "• Guida TV automatica per le liste in chiaro che non ce l'hanno: la trova Canaletto\n• Abbina meglio i canali scritti in modo diverso, come \"Rai 1 (1080p)\"\n• Scrive per quanti canali la guida è attiva"
+  "codice": 15,
+  "versione": "2.4",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/aa3185ad449b25f916e86d9c662631b551eb13a8/Canaletto.apk",
+  "sha256": "996a783ccb09301d3f484f9dcb2a23a48ac176ca9231678740c06fb22b2ea98b",
+  "novita": "Nuovo aspetto: colori del tramonto, nuova icona e nuovo sfondo."
 }
