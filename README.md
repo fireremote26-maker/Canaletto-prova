@@ -2,9 +2,9 @@
 
 Lettore di liste M3U e Xtream Codes per Fire TV Stick (Fire OS) e Android TV, con guida TV, film e serie, preferiti e ricerca.
 
-**Canali in chiaro:** il file [canali.m3u](canali.m3u) elenca flussi gratuiti messi online dalle emittenti, uguale per tutti. Canaletto non trasmette né ospita nulla. Alcuni canali si vedono solo dall'Italia. Le emittenti possono chiedere di togliere un canale aprendo una segnalazione (Issue).
+**L'app non contiene canali.** Si aggiunge una lista con il link, e bisogna avere il diritto di usarla.
 
-**Liste personali:** ognuno può aggiungere la propria e deve avere il diritto di usarla.
+Il file [lista.txt](lista.txt) può indicare una lista uguale per tutti: la usa chi non ha messo un link suo.
 
 - Versione: 2.8 (di prova)
 - Scarica: [Canaletto.apk](https://github.com/fireremote26-maker/Canaletto-prova/raw/main/Canaletto.apk)
