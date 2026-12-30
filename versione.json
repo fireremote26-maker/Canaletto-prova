@@ -1,7 +1,7 @@
 {
-  "codice": 19,
-  "versione": "2.8",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/c93efa7553af914006f943e57f8f7b4dfe5d3bb7/Canaletto.apk",
-  "sha256": "a964fafe205b3862456290cb052782468dfc99262c68abd6bd0686c6a8e85a0e",
-  "novita": "Canali in chiaro già pronti in Diretta TV."
+  "codice": 20,
+  "versione": "2.9",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/e20438e4d1d20f2b983d38b25d60b1f87fbe4b28/Canaletto.apk",
+  "sha256": "e6667cb09e7d6d90ddf6180cd5c3efc115adca7a1a89e27a51c0d21ffc4447dc",
+  "novita": "App vuota con il solo link. Lista per tutti. Tolta la scritta VPN."
 }
