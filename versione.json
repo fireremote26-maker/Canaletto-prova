@@ -1,7 +1,7 @@
 {
-  "codice": 18,
-  "versione": "2.7",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/2b7cf09d56ff499919af5365a851371ea759cf00/Canaletto.apk",
-  "sha256": "837eb2889b289d88c992c3e590abaf75c2b27b4f418302f7c8bb0e3e88673b17",
-  "novita": "Nuova icona per il menu della Fire TV."
+  "codice": 19,
+  "versione": "2.8",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/c93efa7553af914006f943e57f8f7b4dfe5d3bb7/Canaletto.apk",
+  "sha256": "a964fafe205b3862456290cb052782468dfc99262c68abd6bd0686c6a8e85a0e",
+  "novita": "Canali in chiaro già pronti in Diretta TV."
 }
