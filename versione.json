@@ -1,7 +1,7 @@
 {
-  "codice": 17,
-  "versione": "2.6",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/4d2edde5666d667a612f6f30061163f8891c17bd/Canaletto.apk",
-  "sha256": "67a464700209c0d3716656feb925835fc9be90cb568b59c49771555c240f7d41",
-  "novita": "Se un canale non si apre, riprova più volte e dice il motivo."
+  "codice": 18,
+  "versione": "2.7",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/2b7cf09d56ff499919af5365a851371ea759cf00/Canaletto.apk",
+  "sha256": "837eb2889b289d88c992c3e590abaf75c2b27b4f418302f7c8bb0e3e88673b17",
+  "novita": "Nuova icona per il menu della Fire TV."
 }
