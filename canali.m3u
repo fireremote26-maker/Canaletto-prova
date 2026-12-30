@@ -1,6 +1,5 @@
 #EXTM3U
-# Canali in chiaro di Canaletto: questo file vale per tutti e si aggiorna da solo ogni 24 ore.
-# Solo flussi gratuiti messi online dalle emittenti. Il file è pubblico: mai link con utente e password.
+# Per cambiare i canali si modifica questo stesso file. Per toglierne uno si cancellano le sue due righe.
 # Ogni canale occupa due righe: nome (con gruppo e logo) e indirizzo. Per toglierne uno si cancellano entrambe.
 
 #EXTINF:-1 tvg-id="RaiNews24.it" tvg-logo="https://i.imgur.com/gdzGwB6.png" group-title="Rai",Rai News 24
