@@ -1,4 +1,4 @@
 # Lista per tutti: incolla il link qui sotto, su una riga da sola, e salva (Commit changes).
 # Per cambiarla sostituisci il link. Per toglierla a tutti cancella la riga.
 # Questo file è pubblico: niente link con utente e password.
-https://github.com/fireremote26-maker/Canaletto-prova/raw/main/canali.m3u
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_italy.m3u8
