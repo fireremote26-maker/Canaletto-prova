@@ -6,6 +6,6 @@ Lettore di liste M3U e Xtream Codes per Fire TV Stick (Fire OS) e Android TV, co
 
 **Liste personali:** ognuno può aggiungere la propria e deve avere il diritto di usarla.
 
-- Versione: 2.7 (di prova)
+- Versione: 2.8 (di prova)
 - Scarica: [Canaletto.apk](https://github.com/fireremote26-maker/Canaletto-prova/raw/main/Canaletto.apk)
 - Android 5.1 / Fire OS 5 o successivo. Non funziona sulle Stick con Vega OS.
