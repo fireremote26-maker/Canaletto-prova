@@ -1,7 +1,7 @@
 {
-  "codice": 20,
-  "versione": "2.9",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/e20438e4d1d20f2b983d38b25d60b1f87fbe4b28/Canaletto.apk",
-  "sha256": "e6667cb09e7d6d90ddf6180cd5c3efc115adca7a1a89e27a51c0d21ffc4447dc",
-  "novita": "App vuota con il solo link. Lista per tutti. Tolta la scritta VPN."
+  "codice": 21,
+  "versione": "3.0",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/68592290abd63e6b7e93d8e1cc0c7a02e1ad5fb4/Canaletto.apk",
+  "sha256": "d2bf5fb9923c7da8cc2bd0bfe351142e003b6f729558e2d19142056f25c43e1c",
+  "novita": "Permesso per gli aggiornamenti: il pulsante porta sempre alle Opzioni sviluppatore."
 }
