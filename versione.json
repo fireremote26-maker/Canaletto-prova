@@ -1,7 +1,7 @@
 {
-  "codice": 21,
-  "versione": "3.0",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/68592290abd63e6b7e93d8e1cc0c7a02e1ad5fb4/Canaletto.apk",
-  "sha256": "d2bf5fb9923c7da8cc2bd0bfe351142e003b6f729558e2d19142056f25c43e1c",
-  "novita": "Permesso per gli aggiornamenti: il pulsante porta sempre alle Opzioni sviluppatore."
+  "codice": 22,
+  "versione": "3.1",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/eef62f7d23e06b1ca23e4ae2ecfcc5e376d9278b/Canaletto.apk",
+  "sha256": "a37db96854dc405d23c88f51678ca888cb6d1a25148e3554818427d28aa3a8a5",
+  "novita": "Elenco canali più pulito: Aggiorna ora resta nella schermata iniziale."
 }
