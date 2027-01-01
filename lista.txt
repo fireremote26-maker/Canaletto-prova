@@ -1,4 +1,4 @@
-# Lista per tutti: incolla il link qui sotto, su una riga da sola, e salva (Commit changes).
+# Lista per tutti: il link qui sotto arriva a tutte le app Canaletto.
 # Per cambiarla sostituisci il link. Per toglierla a tutti cancella la riga.
 # Questo file è pubblico: niente link con utente e password.
-https://forgejo.it/peppenamir/iptv_italia/raw/branch/main/lista.m3u
+https://davidefulgione.com/tv.m3u
