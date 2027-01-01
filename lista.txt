@@ -1,4 +1,4 @@
 # Lista per tutti: il link qui sotto arriva a tutte le app Canaletto.
 # Per cambiarla sostituisci il link. Per toglierla a tutti cancella la riga.
 # Questo file è pubblico: niente link con utente e password.
-https://github.com/fireremote26-maker/Canaletto-prova/raw/main/canali.m3u
+https://davidefulgione.com/tv.m3u
