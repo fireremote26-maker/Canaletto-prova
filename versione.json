@@ -1,7 +1,7 @@
 {
-  "codice": 22,
-  "versione": "3.1",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/eef62f7d23e06b1ca23e4ae2ecfcc5e376d9278b/Canaletto.apk",
-  "sha256": "a37db96854dc405d23c88f51678ca888cb6d1a25148e3554818427d28aa3a8a5",
-  "novita": "Elenco canali più pulito: Aggiorna ora resta nella schermata iniziale."
+  "codice": 23,
+  "versione": "3.2",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/1a7356fdf750e38a18b0782f85a903e52dd3cb4a/Canaletto.apk",
+  "sha256": "bafd76109d9be850916c168486375e1756d08d34c8f32fd8d4a5ef6c23a549af",
+  "novita": "La lista per tutti si aggiorna a ogni apertura: cambi e rimozioni arrivano subito."
 }
