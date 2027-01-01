@@ -1,7 +1,7 @@
 {
-  "codice": 24,
-  "versione": "3.3",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/536a11297b82ee98b075028a2a1086c28505e360/Canaletto.apk",
-  "sha256": "e0da9566e704e96ae78754bae99e62b91572172ca09700139419d2f59e86896d",
-  "novita": "Nuovo pulsante Togli la lista in Gestisci lista."
+  "codice": 25,
+  "versione": "3.4",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/6b1f3d320a83e297bca031ef48c8babe79117391/Canaletto.apk",
+  "sha256": "1fcffe80c927170766a85217605ce10352d525f99bc13e20ff2e15116f32e0af",
+  "novita": "La lista per tutti arriva più in fretta: circa un minuto dopo il caricamento."
 }
