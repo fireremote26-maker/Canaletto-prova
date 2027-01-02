@@ -1,7 +1,7 @@
 {
-  "codice": 25,
-  "versione": "3.4",
-  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/6b1f3d320a83e297bca031ef48c8babe79117391/Canaletto.apk",
-  "sha256": "1fcffe80c927170766a85217605ce10352d525f99bc13e20ff2e15116f32e0af",
-  "novita": "La lista per tutti arriva più in fretta: circa un minuto dopo il caricamento."
+  "codice": 26,
+  "versione": "3.5",
+  "apk": "https://github.com/fireremote26-maker/Canaletto-prova/raw/1e7b15c6f6971d79f2b221b597fbad9debaeacf7/Canaletto.apk",
+  "sha256": "98fa121f65fc914c3c6aceb7bcd95f3dd424803799c380bd63e54f606497a0fa",
+  "novita": "Alla prima apertura si accendono subito gli aggiornamenti. I canali arrivano da soli: tolti link e codice QR."
 }
